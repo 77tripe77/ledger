@@ -50,7 +50,8 @@ class ExportTransactionsHandler extends Handler
 
     public function getButton(): ActionButtonContract
     {
-        return ActionButton::make('Экспорт CSV')
-            ->method('handle');
+        $url = url('/admin/resource/transaction-resource/handler/export-transactions-handler');
+
+        return ActionButton::make('Экспорт CSV', $url);
     }
 }
